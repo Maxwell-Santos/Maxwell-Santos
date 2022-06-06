@@ -1,33 +1,38 @@
-### Eaaee, eu sou o Maxwell e será um prazer te conhecer! Estou em busca do meu primeiro emprego como júnior.
+<h1 align="center">Eaee, eu sou o Maxwell 👋</h1> 
+<br>
 
-Após me formar como técnico em Desenvolvimento de Sistemas, me apaixonei pela web, como as coisas tomam formas e cores tudo do jeito que eu bem entender é uma liberdade que eu gosto muito.
+### Será um prazer te conhecer! 
+🔭Estou em busca do meu primeiro emprego e minha meta é me ternonar um **Desenvolvedor Frontend**💅🏽💅🏽
 
-Aliás, todo mundo gosta de liberdade, seja ela qual for. Eu por exemplo, gosto de desenhar, mas na programação, encontrei oportunidades infinitas de criação, a internet foi uma invenção que veio para mudar e melhorar a vida das pessoas e estou pronto para fazer parte disso.
+Após me formar como técnico em Desenvolvimento de Sistemas, me apaixonei pela web, como as coisas tomam formas e cores tudo do jeito que eu bem entender, é uma liberdade que gosto muito.
 
+**Uma curiosidade minha é que eu gosto de desenhar**, e até que sou bom nisso. Na programação, encontrei oportunidades infinitas de criação, a internet foi uma invenção que veio para mudar e melhorar a vida das pessoas e estou pronto para fazer parte disso.
 
- ### Busco uma vaga como desenvolvedor Front-end
-
-##
  <div>
   <a href="https://github.com/Maxwell-Santos">
  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Maxwell-Santos&show_icons=true&theme=react&include_all_commits=true&count_private=true"/>
  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maxwell-Santos&layout=compact&langs_count=7&theme=react"/>
 </div>
  <br>
- <div align="end">
-   <img align="center" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg'           width="40px" height="30px"/>
-   <img align="center" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg'             width="40px" height="30px"/>
-   <img align="center" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' width="40px" height="30px"/>
-   <img align="center" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' width="40px" height="30px"/>
-   <img align="center" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg'           width="40px" height="30px"/>
-   <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg"width="40"   height="30"/>
-   <img align="center" src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg"                     width="40"   height="30"/>
-  
+ 
+ ###  🧰 Algumas das ferramentas de trabalho
+
+ <div>
+   <img align="center" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg'           width="40" height="30"/>
+   <img align="center" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg'             width="40" height="30"/>
+   <img align="center" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' width="40" height="30"/>
+   <img align="center" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' width="40" height="30"/>
+   <img align="center" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg'           width="40" height="30"/>
+   <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg"width="40" height="30"/>
+   <img align="center" src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg"                    width="40" height="30"/>  
   </div>
  
- ##
+
  
  <div align="end"> 
+  
+  ### Um pouco sobre mim...
+  
    <a href="https://www.facebook.com/profile.php?id=000000000000000" target="_blank">
      <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" target="_blank">
    </a>
