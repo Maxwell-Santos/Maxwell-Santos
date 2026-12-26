@@ -2,9 +2,6 @@
    <a href="https://www.linkedin.com/in/maxwell-santos-2ab722210" target="_blank">
      <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
    </a> 
-   <a href = "mailto:usuario@example.com" target="_blank">
-     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-   </a>
  </div>
  
 <h1 align="center">Eaee, eu sou o Maxwell 👋</h1> 
